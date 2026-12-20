@@ -31,3 +31,7 @@ class PanierVide(SoukConnectError):
 
 class TransitionInterdite(SoukConnectError):
     """Le statut actuel de la commande n'autorise pas cette action."""
+
+
+class PaiementRefuse(SoukConnectError):
+    """Le moyen de paiement a refusé l'opération (plafond dépassé, carte refusée...)."""
