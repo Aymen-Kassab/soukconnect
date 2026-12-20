@@ -21,3 +21,6 @@ select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
 [tool.ruff.lint.per-file-ignores]
 # Les exceptions métier portent des noms français qui parlent au métier (StockInsuffisant)
 "soukconnect/exceptions.py" = ["N818"]
+"soukconnect/catalogue.py" = ["N818"]
+"soukconnect/file_commandes.py" = ["N818"]
+"soukconnect/pile.py" = ["N818"]
