@@ -24,3 +24,10 @@ select = ["E", "W", "F", "I", "N", "B", "UP", "SIM"]
 "soukconnect/catalogue.py" = ["N818"]
 "soukconnect/file_commandes.py" = ["N818"]
 "soukconnect/pile.py" = ["N818"]
+[tool.coverage.run]
+source = ["soukconnect"]
+branch = true
+
+[tool.coverage.report]
+show_missing = true
+fail_under = 80
