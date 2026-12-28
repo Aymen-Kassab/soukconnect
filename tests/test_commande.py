@@ -33,7 +33,9 @@ def test_le_numero_suit_le_format_sc():
 
 
 def test_deux_commandes_ont_des_numeros_differents():
-    assert commande_de((huile(), 1)).numero != commande_de((huile(), 1)).numero
+    premiere = commande_de((huile(), 1))
+    deuxieme = commande_de((huile(), 1))
+    assert premiere.numero != deuxieme.numero
 
 
 def test_commander_reserve_le_stock_et_vide_le_panier():
