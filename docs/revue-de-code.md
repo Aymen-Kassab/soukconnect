@@ -16,3 +16,12 @@ Règle de bienveillance : on commente le code, jamais la personne. On propose pl
 - Ce que l'IA a signalé et que nous n'avions pas vu : …
 - Ce que nous avons vu et que l'IA a manqué : …
 - Remarques de l'IA rejetées, et pourquoi : …
+
+## Relecture US-32 (alerte de stock bas)
+
+Relecture faite seul, l'IA servant de troisième relecteur.
+
+- Ce que l'IA a signalé et que nous avions vu : le nom de la coopérative dans `Alerte` (imposé par le test d'acceptation).
+- Ce que l'IA a signalé et que nous n'avions pas vu : rien ne publie `commande_payee` hors des tests ; `isinstance` au lieu du polymorphisme ; pas de test de borne à 5 unités.
+- Ce que nous avons vu et que l'IA a manqué : (à compléter).
+- Remarques de l'IA rejetées, et pourquoi : liste `alertes` publique, gardée telle quelle car le test l'attend.
