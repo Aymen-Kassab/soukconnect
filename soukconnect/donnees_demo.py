@@ -4,8 +4,10 @@ from __future__ import annotations
 
 from dataclasses import dataclass
 from decimal import Decimal
+from pathlib import Path
 
 from soukconnect.alerte_stock import AlerteStock
+from soukconnect.assistant import AssistantClient
 from soukconnect.catalogue import Catalogue
 from soukconnect.categories import Categorie
 from soukconnect.cooperative import Cooperative
@@ -17,6 +19,8 @@ from soukconnect.produit import Produit, ProduitEnStock, ProduitNumerique, Produ
 from soukconnect.service_catalogue import ServiceCatalogue
 from soukconnect.service_commande import ServiceCommande
 
+DOSSIER_FAQ = Path(__file__).resolve().parent.parent / "donnees" / "faq"
+
 
 @dataclass
 class Etat:
@@ -27,6 +31,7 @@ class Etat:
     commandes: DepotCommandes
     service_commande: ServiceCommande
     paiements: MoyenPaiementFactory
+    assistant: AssistantClient
     alertes: AlerteStock
 
 
@@ -78,5 +83,6 @@ def creer_etat_demo() -> Etat:
         commandes=commandes,
         service_commande=ServiceCommande(commandes, evenements),
         paiements=MoyenPaiementFactory(PasserelleSimulee()),
+        assistant=AssistantClient.depuis_dossier(DOSSIER_FAQ),
         alertes=alertes,
     )

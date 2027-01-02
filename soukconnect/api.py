@@ -30,6 +30,8 @@ from soukconnect.schemas import (
     PanierDto,
     PanierIn,
     ProduitDto,
+    QuestionIn,
+    ReponseDto,
 )
 
 DOSSIER_WEB = Path(__file__).resolve().parent.parent / "web"
@@ -154,6 +156,13 @@ def expedier_commande(numero: str, etat: EtatInjecte):
 def annuler_commande(numero: str, etat: EtatInjecte) -> Response:
     etat.service_commande.annuler(numero)  # 409 si déjà expédiée
     return Response(status_code=204)
+
+
+# --- Assistant IA ------------------------------------------------------------------------
+@routeur.post("/assistant/questions", response_model=ReponseDto, tags=["assistant"])
+def poser_question(corps: QuestionIn, etat: EtatInjecte):
+    reponse = etat.assistant.repondre(corps.question)
+    return ReponseDto(reponse=reponse.texte, sources=reponse.sources, score=reponse.score)
 
 
 # --- Assemblage de l'application ---------------------------------------------------------
