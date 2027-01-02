@@ -1,0 +1,16 @@
+[
+  {"question": "Quels moyens de paiement acceptez-vous ?", "source": "paiement.md › Moyens de paiement acceptés"},
+  {"question": "Mon numéro de carte est-il conservé ?", "source": "paiement.md › Sécurité du paiement par carte"},
+  {"question": "Comment utiliser un code promo ?", "source": "paiement.md › Codes promo"},
+  {"question": "Puis-je payer en espèces ?", "source": "paiement.md › Moyens de paiement acceptés"},
+  {"question": "Quel est le plafond du paiement à la livraison ?", "source": "paiement.md › Paiement à la livraison"},
+  {"question": "Quel est le délai de livraison ?", "source": "livraison.md › Délais de livraison"},
+  {"question": "Quels sont les frais de livraison ?", "source": "livraison.md › Frais de livraison"},
+  {"question": "La livraison est-elle gratuite ?", "source": "livraison.md › Frais de livraison"},
+  {"question": "Un atelier en ligne a-t-il des frais de livraison ?", "source": "livraison.md › Produits numériques"},
+  {"question": "Puis-je retourner un produit ?", "source": "retours.md › Retours et remboursements"},
+  {"question": "Quels produits ne sont pas repris ?", "source": "retours.md › Produits non repris"},
+  {"question": "Comment annuler ma commande ?", "source": "retours.md › Annuler une commande"},
+  {"question": "Quelles coopératives sont sur la plateforme ?", "source": "cooperatives.md › Présentation des coopératives"},
+  {"question": "Comment contacter une coopérative ?", "source": "cooperatives.md › Contacter une coopérative"}
+]
